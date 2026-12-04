@@ -4,3 +4,13 @@ theme: jekyll-theme-minimal
 show_downloads: false
 logo: assets/img/logo.png
 favicon: /assets/img/favicon.png
+
+# OGP / Social Media
+twitter:
+  card: summary_large_image
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/img/title_logo.jpeg
