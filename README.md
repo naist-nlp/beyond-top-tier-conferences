@@ -1,6 +1,6 @@
 # Beyond Top-Tier Conferences
 
-https://naist-nlp.github.io/breaking-into-top-tier-conferences/
+https://naist-nlp.github.io/beyond-top-tier-conferences/
 
 このレポジトリは言語処理学会第33回年次大会（NLP2027）併設ワークショップ「気軽に国際会議を目指しましょう」のHPのために整備されました。
 

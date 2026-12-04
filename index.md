@@ -1,4 +1,4 @@
-![AI時代に国際会議を目指しますか？](assets/img/title_logo.png "title_logo")
+![AI時代に国際会議を目指しますか？](assets/img/title_logo.jpeg "title_logo")
 # AI時代に国際会議を目指しますか？
 
 言語処理学会第33回年次大会（NLP2027）併設ワークショップ
