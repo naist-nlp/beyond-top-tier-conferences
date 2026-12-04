@@ -36,7 +36,7 @@ Plan: Invited Talk, Panel Discussion, Hand-on, Talk for experience...
 - [Taro Watanabe](https://sites.google.com/site/tarowtnb/), NAIST
 - [Yusuke Oda](https://www.predicate.jp/), NII/NAIST
 - [Hidetaka Kamigaito](https://sites.google.com/site/hidetakakamigaito/), NAIST
-- [Masahiro Kaneko](https://sites.google.com/view/masahirokaneko), MBZUAI
+- [Masahiro Kaneko](https://masahiro-kaneko.com/), MBZUAI
 - [Tatsuya Hiraoka](https://tathi.github.io/), MBZUAI/NAIST/RIKEN
 - [Yusuke Sakai](https://www.yusuke1997.jp/), NAIST
 
