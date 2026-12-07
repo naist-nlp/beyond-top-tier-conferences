@@ -21,14 +21,14 @@ AIの発展により，研究テーマを選定，コードを書いて実験を
 
 TBA（12月中旬あたりにゲストが決まり次第、公開予定）
 
-Plan: Invited Talk, Panel Discussion, Hand-on, Talk for experience...
+Plan: Invited Talk, Panel Discussion, Hand-on, In-demand skills/talent...
 
 
 ## Call for Ideas!!
 
 1. パネルディスカッションでの議題を募集します。
  - [LINK: TBA]
-2. 論文投稿や採択などについてのtipsや体験談を募集します。
+2. ハンズオンの題材を投票します。
  - [LINK: TBA]
 
 ## Organization Committee
