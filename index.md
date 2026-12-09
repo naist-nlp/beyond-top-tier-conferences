@@ -14,7 +14,7 @@ AIの発展により，研究テーマを選定，コードを書いて実験を
 ※ 現地のみ。オンラインでの配信予定はありません。
 
 【参考】前回開催（気軽に国際会議を目指しましょう）の概要はこちら：
-https://naist-nlp.github.io/breaking-into-top-tier-conferences/
+[https://naist-nlp.github.io/breaking-into-top-tier-conferences/](https://naist-nlp.github.io/breaking-into-top-tier-conferences/)
 
 ## News
 
